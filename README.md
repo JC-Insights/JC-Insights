@@ -1,10 +1,12 @@
 <div align="center">
 
-# 👋 Hi, I'm Juan Carlos!
+# 👋 Hi, I'm Juan Carlos Vértiz!
 
 ### Business Operations & Analytics
 
 **Turning Operational Data into Business Insights**
+
+*JC Insights | Personal Analytics Portfolio*
 
 ![Business Operations](https://img.shields.io/badge/Business_Operations-082C50?style=flat-square&logoColor=white) ![Process Improvement](https://img.shields.io/badge/Process_Improvement-145A83?style=flat-square&logoColor=white) ![Data Analysis](https://img.shields.io/badge/Data_Analysis-28A6C4?style=flat-square&logoColor=white)
 
@@ -16,11 +18,11 @@
 
 ## 🎯 About Me
 
-I'm a **Business Operations & Analytics professional with 10+ years of experience** in commercial operations, revenue processes, inventory coordination, campaign execution, and performance reporting.
+I'm a **Business Operations & Analytics professional with over 10 years of experience** across commercial operations, revenue operations, media planning, inventory coordination, and business reporting.
 
-My work has involved coordinating operational activities, validating business information, and supporting cross-functional teams. I have complemented that experience with applied analytics training and independent analytical projects using Python and pandas.
+Building on this experience, I've developed analytical skills through hands-on projects using **Python, pandas, SQL fundamentals, and data visualization**.
 
-I'm focused on **Business Operations Analyst** opportunities where I can combine operational knowledge and analytical thinking to improve visibility, investigate process challenges, and support informed decisions.
+My goal is to apply this combination of operational experience and analytical skills in **Business Operations Analyst** roles, helping organizations strengthen reporting visibility, improve processes, and support informed business decisions.
 
 > **My approach:** Understand the business problem → Analyze data and operational processes → Communicate insights and recommendations.
 
@@ -71,4 +73,4 @@ An academic analysis of **4,000 gym membership records**, comparing classificati
 - 🌐 **Portfolio:** [juancarlosvertiz.com](https://www.juancarlosvertiz.com/)
 - 💼 **LinkedIn:** [Juan Carlos Vértiz](https://linkedin.com/in/juan-carlos-vm/)
 
-<sub>These projects demonstrate academic and applied analytical work. Project findings and recommendations are not claims of deployed solutions or measured commercial impact.</sub>
+*These projects demonstrate academic and applied analytical work. Project findings and recommendations are not claims of deployed solutions or measured commercial impact.*
